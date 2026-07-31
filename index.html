@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b28" />
+  <title>A Letter For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="night" id="app">
+    <div class="stars stars-back" aria-hidden="true"></div>
+    <div class="stars stars-front" aria-hidden="true"></div>
+    <div class="aurora aurora-one" aria-hidden="true"></div>
+    <div class="aurora aurora-two" aria-hidden="true"></div>
+    <div class="particle-layer" id="ambientParticles" aria-hidden="true"></div>
+
+    <header class="topbar"><span class="brand-dot"></span><span>A LITTLE SOMETHING</span></header>
+
+    <section class="experience" aria-label="A heartfelt letter">
+      <p class="eyebrow">delivered by the night sky</p>
+      <div class="letter-stage" id="letterStage">
+        <div class="envelope-aura" aria-hidden="true"></div>
+        <div class="envelope" id="envelope" role="img" aria-label="A sealed cream envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-sleeve"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <button class="wax-seal" id="waxSeal" aria-label="Open the letter"><span>♥</span></button>
+        </div>
+        <article class="letter-paper" id="letterPaper" aria-label="Handwritten letter">
+          <div class="paper-fiber" aria-hidden="true"></div>
+          <p class="letter-date">for you, always</p>
+          <div class="letter-copy" id="letterCopy"></div>
+          <div class="letter-actions" id="letterActions" hidden>
+            <button class="action-button primary" id="readAgain">♥&nbsp; Read Again</button>
+            <button class="action-button secondary" id="closeLetter">Close Letter</button>
+          </div>
+        </article>
+      </div>
+      <p class="caption" id="caption">Someone left you a letter...</p>
+      <button class="open-button" id="openLetter">Open Letter <span>✦</span></button>
+      <p class="hint" id="hint">take your time</p>
+    </section>
+    <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
